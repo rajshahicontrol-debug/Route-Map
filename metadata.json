@@ -1,0 +1,6 @@
+{
+  "name": "Route Map",
+  "description": "বাংলাদেশ রেলওয়ে পশ্চিমাঞ্চলের পূর্ণাঙ্গ রুট ম্যাপ, স্টেশন দূরত্ব নির্ণয়, সেকশনাল স্পীড (বিজি/এমজি), ট্রেন স্টপেজ ও লাইভ জিপিএস স্পীডোমিটার অ্যাপ।",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

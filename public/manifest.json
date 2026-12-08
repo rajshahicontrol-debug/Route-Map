@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Route Map",
+  "short_name": "Route Map",
+  "description": "বাংলাদেশ রেলওয়ে পশ্চিমাঞ্চলের পূর্ণাঙ্গ রুট ম্যাপ, স্টেশন দূরত্ব, বিজি/এমজি সেকশনাল স্পীড, ট্রেন সময়সূচী ও লাইভ জিপিএস।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
